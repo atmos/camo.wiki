@@ -1,1 +1,1 @@
-Welcome to the camo wiki!
+[Generating Signed Image URLs](Generating-Signed-Image-URLs)
