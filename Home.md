@@ -1,1 +1,1 @@
-[Generating Signed Image URLs](Generating-Signed-Image-URLs)
+- [Generating Signed Image URLs](Generating-Signed-Image-URLs)
