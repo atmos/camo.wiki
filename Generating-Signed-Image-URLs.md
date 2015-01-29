@@ -1,5 +1,7 @@
 ## Ruby Example
 
+You might like the [camo gem](https://github.com/ankane/camo), or you might like adding something like the following class directly to your application. 
+
 ```ruby
 require "openssl"
 
