@@ -1,4 +1,4 @@
-# Ruby Example
+## Ruby Example
 
 ```ruby
 require "openssl"
