@@ -59,3 +59,38 @@ class Camo
   end
 end
 ```
+
+
+
+## PHP Example
+```
+<?php
+class Camo 
+{
+	private $url;
+	private $key;
+	private $host;
+
+	public function __construct($url,$key = '2a0953c62678888',$host='https://examplecamo.herokuapp.com')
+	{
+		$this->url = $url;
+		$this->key = $key;
+		$this->host = $host;
+	}
+
+	private function proxy_url()
+	{
+		$digest = hash_hmac('sha1', $this->url, $this->key);
+		$hex_url = bin2hex($this->url);
+		return $this->host.'/'.$digest.'/'."$hex_url";
+	}
+
+	public function __toString()
+	{
+		return $this->proxy_url();
+	}
+}
+
+$camo = new Camo('http://i.imgur.com/eQ5fvKW.png');
+echo $camo;
+```
