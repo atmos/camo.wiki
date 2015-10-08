@@ -63,7 +63,7 @@ end
 
 
 ## PHP Example
-```
+```php
 <?php
 class Camo 
 {
